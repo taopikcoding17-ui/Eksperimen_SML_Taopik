@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/826230852018804556
+creation_time: 1775525320159
+experiment_id: '826230852018804556'
+last_update_time: 1775525320159
+lifecycle_stage: active
+name: Titanic_Model
